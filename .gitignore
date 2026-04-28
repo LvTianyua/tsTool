@@ -1,0 +1,9 @@
+.svn/
+.vs/
+x64/
+Debug/
+Release/
+*.ipch
+*.db
+*.log
+*.pdb
